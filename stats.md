@@ -2,7 +2,7 @@
 #### porn.txt
 Entries: 1580 <br> 
 #### antimalware.txt
-Entries: 7404 <br> 
+Entries: 7405 <br> 
 #### antitypo.txt
 Entries: 833 <br> 
 #### anti-redirectors.txt
