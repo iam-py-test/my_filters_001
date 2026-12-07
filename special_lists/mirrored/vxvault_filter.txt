@@ -2,11 +2,15 @@
 ! Description: VXVault's latest 100 links compiled into a filterlist. All credit to VXVault for finding these urls
 ! Script last updated: 3/10/2023
 ! Expires: 1 day
-! Last updated: 01/12/2026
+! Last updated: 07/12/2026
 ! Homepage: https://github.com/iam-py-test/vxvault_filter
 ! Data from http://vxvault.net/URL_List.php. All credit to VXVault for finding these URLs
 ! VX Vault last 100 Links
-! Tue, 01 Dec 2026 09:20:08 +0000
+! Mon, 07 Dec 2026 01:49:16 +0000
+||ffs-downloads.pages.dev/cartastrap2.exe^$all
+||212.68.34.150/HealthService.exe^$all
+||212.68.34.150/SecurityHealthMonitor.exe^$all
+||212.68.34.150/zorno.exe^$all
 ||2.27.61.69/liper.exe^$all
 ||2.27.61.69/ogg.exe^$all
 ||95.155.151.113/d/xd.arm^$all
@@ -104,7 +108,3 @@
 ||66.63.187.150/file/build2.exe^$all
 ||66.63.187.150/file/build.exe^$all
 ||aquafusion.com.co/ngbx/ngown.exe^$all
-||59.99.215.146/Mozi.m^$all
-||github.com/clipaCHEAT/chaaa/raw/refs/heads/main/Built.exe^$all
-||github.com/Abdulah345/pizdaporc/raw/refs/heads/main/XClient.exe^$all
-||newvideo.link/temp/xnsjjxja.exe^$all
