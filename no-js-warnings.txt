@@ -2,10 +2,11 @@
 ! Expires: 30 days
 ! Description: Tired of websites telling you to enable JavaScript? This list aims to remove some of those warnings
 
-! site-specific cosmedic filters
+! site-specific cosmetic filters
 drweb.com##.JsDisabled
 python.org###nojs
 ! pypi.org##.notification-bar--warning.notification-bar
+codeberg.org##body.no-js > div > span > div:has-text("requires JavaScript")
 
 ! generic cosmetic filters:
 ! mostly substack.com
