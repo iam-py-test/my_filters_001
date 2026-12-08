@@ -6,6 +6,7 @@
 drweb.com##.JsDisabled
 python.org###nojs
 ! pypi.org##.notification-bar--warning.notification-bar
+codeberg.org##body.no-js > div > span > div:has-text("requires JavaScript")
 
 ! generic cosmetic filters:
 ! mostly substack.com
