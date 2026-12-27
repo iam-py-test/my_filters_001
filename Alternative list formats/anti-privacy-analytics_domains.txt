@@ -590,3 +590,4 @@ sentry.contabo.net
 sentry.5nix.com
 matomo.openstreetmap.org
 plausible.canine.tools
+analytics.wikitide.net
